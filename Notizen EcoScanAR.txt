@@ -1,0 +1,17 @@
+UI Text Bsp "Löwe", dort wird String gespeichtert als "SelectetGameObject"
+
+Die Prefabs unter den PlacementIndicator und auf Abruf des Ausgewählten Strings das passende Tier anzeigen lassen
+
+Nachdem Tier platziert ist =>
+
+Neues Canvas:
+
+- Fragen zum Tier
+- jeweils 3 Antwortmöglichkeiten
+- Punktestand Anzeige
+- Auflösung
+
+
+Nachdem die Frage beantwortet wurde soll nun durch den "Weiter" Button das "PlacementLock" aufgehoben werden
+und der MainMenuCanvas erneut erscheinen.
+
