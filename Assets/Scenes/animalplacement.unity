@@ -131,9 +131,6 @@ GameObject:
   - component: {fileID: 47452810}
   - component: {fileID: 47452809}
   - component: {fileID: 47452808}
-  - component: {fileID: 47452812}
-  - component: {fileID: 47452813}
-  - component: {fileID: 47452814}
   - component: {fileID: 47452815}
   m_Layer: 0
   m_Name: XR Origin
@@ -208,50 +205,6 @@ Transform:
   - {fileID: 1567699677}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &47452812
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 47452807}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a033a0a586d75094191d5c463161bf9d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  placementIndicator: {fileID: 4818540140377040414, guid: 05f7a78a8f10cc144864c8868512bb87, type: 3}
-  lionPrefab: {fileID: 5162706932037280848, guid: 2cce03a5e9dec4d4186090de672b8ef8, type: 3}
-  penguinPrefab: {fileID: 219182403631107384, guid: 593553f8a5521b548b45eb6167a6d070, type: 3}
-  pandaPrefab: {fileID: 1390658922725030637, guid: a461f8f6294f8bf42ae2639444c5a080, type: 3}
-  dolphinPrefab: {fileID: 6879701657872350464, guid: 76a4bba51df309c4cbf3439843d07e1e, type: 3}
-  camelPrefab: {fileID: 2560336396367116667, guid: 1ef522d41147cd440ac0b1761ff7c852, type: 3}
---- !u!114 &47452813
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 47452807}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fdc86167304ab834b90bb663df583ad6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  gameObjectToInstatiate: {fileID: 4818540140377040414, guid: 05f7a78a8f10cc144864c8868512bb87, type: 3}
---- !u!114 &47452814
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 47452807}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: eb151d499d148464a84bce33e413e517, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  gameObjectToInstantiate: {fileID: 4818540140377040414, guid: 05f7a78a8f10cc144864c8868512bb87, type: 3}
 --- !u!114 &47452815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -265,6 +218,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   gameObjectToInstantiate: {fileID: 4818540140377040414, guid: 05f7a78a8f10cc144864c8868512bb87, type: 3}
+  animalDisplayManager: {fileID: 3451755582403145415, guid: 05f7a78a8f10cc144864c8868512bb87, type: 3}
+  placementLocked: 0
 --- !u!1 &94320411
 GameObject:
   m_ObjectHideFlags: 0
@@ -299,9 +254,9 @@ RectTransform:
   - {fileID: 1406641751}
   m_Father: {fileID: 1868113276}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 60, y: -540}
   m_SizeDelta: {x: 160, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &94320413
@@ -586,8 +541,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -136, y: 878.2317}
-  m_SizeDelta: {x: -306.2075, y: -1790.6146}
+  m_AnchoredPosition: {x: -185.7893, y: 878.2317}
+  m_SizeDelta: {x: -405.7861, y: -1790.6146}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &299991089
 MonoBehaviour:
@@ -661,8 +616,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 390.17728, y: -64.693}
-  m_SizeDelta: {x: 751.0357, y: 129.38}
+  m_AnchoredPosition: {x: 354.94, y: -64.693}
+  m_SizeDelta: {x: 680.55, y: 129.38}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &344996547
 MonoBehaviour:
@@ -719,7 +674,7 @@ MonoBehaviour:
   m_fontSizeMax: 72
   m_fontStyle: 0
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_wordSpacing: 0
@@ -749,7 +704,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -1.2730713, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -797,9 +752,9 @@ RectTransform:
   - {fileID: 1122188155}
   m_Father: {fileID: 1868113276}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 60, y: -180}
   m_SizeDelta: {x: 160, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &381443894
@@ -1152,6 +1107,139 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 459833947}
+  m_CullTransparentMesh: 1
+--- !u!1 &525972587
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 525972588}
+  - component: {fileID: 525972591}
+  - component: {fileID: 525972590}
+  - component: {fileID: 525972589}
+  m_Layer: 5
+  m_Name: NextQuestionButton
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &525972588
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 525972587}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1440788913}
+  m_Father: {fileID: 1712006535}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 298.7, y: -183}
+  m_SizeDelta: {x: 160, y: 30}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &525972589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 525972587}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 525972590}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1778893001}
+        m_TargetAssemblyTypeName: QuizManager, Assembly-CSharp
+        m_MethodName: NextQuestion
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &525972590
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 525972587}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &525972591
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 525972587}
   m_CullTransparentMesh: 1
 --- !u!1 &612407697
 GameObject:
@@ -1587,9 +1675,9 @@ RectTransform:
   - {fileID: 1930817399}
   m_Father: {fileID: 1868113276}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 60, y: -60}
   m_SizeDelta: {x: 160, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &884666495
@@ -1794,7 +1882,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -0.7817993, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -2005,9 +2093,9 @@ RectTransform:
   - {fileID: 947631868}
   m_Father: {fileID: 1868113276}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 60, y: -300}
   m_SizeDelta: {x: 160, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1142974722
@@ -2722,7 +2810,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 402.58, y: 858}
+  m_AnchoredPosition: {x: 434.5, y: 858}
   m_SizeDelta: {x: 274.85, y: 65.8592}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1406641750
@@ -2797,6 +2885,142 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1406641750}
   m_CullTransparentMesh: 1
+--- !u!1 &1440788912
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1440788913}
+  - component: {fileID: 1440788915}
+  - component: {fileID: 1440788914}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1440788913
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1440788912}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 525972588}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1440788914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1440788912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "n\xE4chste Frage"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4281479730
+  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1440788915
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1440788912}
+  m_CullTransparentMesh: 1
 --- !u!1 &1458593637
 GameObject:
   m_ObjectHideFlags: 0
@@ -2831,9 +3055,9 @@ RectTransform:
   - {fileID: 1996359538}
   m_Father: {fileID: 1868113276}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 60, y: -420}
   m_SizeDelta: {x: 160, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1458593639
@@ -2966,8 +3190,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -265, y: -125}
-  m_SizeDelta: {x: 218.2143, y: 53.7683}
+  m_AnchoredPosition: {x: -1, y: -125}
+  m_SizeDelta: {x: 700, y: 53.7683}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1465099293
 MonoBehaviour:
@@ -3013,7 +3237,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1778892999}
+      - m_Target: {fileID: 1778893001}
         m_TargetAssemblyTypeName: QuizManager, Assembly-CSharp
         m_MethodName: SelectAnswer
         m_Mode: 3
@@ -3267,8 +3491,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 262.13, y: -124.99997}
-  m_SizeDelta: {x: 215.0693, y: 53.768}
+  m_AnchoredPosition: {x: -1, y: -248.9}
+  m_SizeDelta: {x: 700, y: 53.768}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1645049197
 MonoBehaviour:
@@ -3314,7 +3538,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1778892999}
+      - m_Target: {fileID: 1778893001}
         m_TargetAssemblyTypeName: QuizManager, Assembly-CSharp
         m_MethodName: SelectAnswer
         m_Mode: 3
@@ -3447,7 +3671,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1778892999}
+      - m_Target: {fileID: 1778893001}
         m_TargetAssemblyTypeName: QuizManager, Assembly-CSharp
         m_MethodName: ContinueGame
         m_Mode: 1
@@ -3528,6 +3752,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   menuCanvas: {fileID: 1705242776}
   placementHint: {fileID: 886412465}
+  animalButtons:
+  - animalName: Lion
+    button: {fileID: 884666495}
+  - animalName: Penguin
+    button: {fileID: 381443894}
+  - animalName: Panda
+    button: {fileID: 1142974722}
+  - animalName: Dolphin
+    button: {fileID: 1458593639}
+  - animalName: Camel
+    button: {fileID: 94320413}
 --- !u!4 &1684888562
 Transform:
   m_ObjectHideFlags: 0
@@ -3615,6 +3850,7 @@ RectTransform:
   - {fileID: 1238955041}
   - {fileID: 2084315832}
   - {fileID: 1661098289}
+  - {fileID: 525972588}
   m_Father: {fileID: 111535490}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -3670,6 +3906,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1778893000}
   - component: {fileID: 1778892999}
+  - component: {fileID: 1778893001}
   m_Layer: 0
   m_Name: QuizManager
   m_TagString: Untagged
@@ -3684,12 +3921,13 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1778892998}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f6144fec3af59304e94fccd2477ab275, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   menuCanvas: {fileID: 1705242776}
+  arPlacement: {fileID: 47452815}
   quizPanel: {fileID: 299991087}
   resultPanel: {fileID: 1712006534}
   questionText: {fileID: 344996547}
@@ -3711,6 +3949,48 @@ MonoBehaviour:
       Fell ihn perfekt tarnt. Als Rudeltier jagt er gemeinsam mit anderen L\xF6wen,
       was die Jagd auf gro\xDFe Beutetiere erleichtert. Seine kr\xE4ftigen Muskeln
       und scharfen Sinne machen ihn zu einem erfolgreichen J\xE4ger."
+  - animalName: Lion
+    question: "Warum br\xFCllt ein L\xF6we?"
+    answers:
+    - "Damit die V\xF6gel mitsingen."
+    - "Um andere L\xF6wen zu warnen und sein Revier zu zeigen."
+    - Um Regen herbeizurufen.
+    correctAnswerIndex: 2
+    informationText: "Ein L\xF6wenbr\xFCllen kann bis zu 8 Kilometer weit zu h\xF6ren
+      sein. Damit zeigen L\xF6wen anderen Tieren und L\xF6wen, dass das Gebiet bereits
+      besetzt ist. So vermeiden sie oft K\xE4mpfe."
+  - animalName: Lion
+    question: "Was frisst ein L\xF6we haupts\xE4chlich?"
+    answers:
+    - Fleisch
+    - Gras
+    - Obst
+    correctAnswerIndex: 2
+    informationText: "L\xF6wen sind Fleischfresser. Sie jagen gemeinsam Tiere wie
+      Zebras oder Antilopen. Mit ihren kr\xE4ftigen Z\xE4hnen k\xF6nnen sie ihre
+      Beute gut fressen."
+  - animalName: Lion
+    question: "Warum hat ein L\xF6wenm\xE4nnchen eine gro\xDFe M\xE4hne?"
+    answers:
+    - Damit es besser schwimmen kann.
+    - Damit es sich vor der Sonne verstecken kann.
+    - "Sie sch\xFCtzt den Hals und beeindruckt andere L\xF6wen."
+    correctAnswerIndex: 2
+    informationText: "Das Kamel ist perfekt an das Leben in trockenen W\xFCsten angepasst.
+      Seine H\xF6cker speichern Fettreserven, aus denen es bei Nahrungsmangel Energie
+      gewinnen kann. Lange Wimpern und verschlie\xDFbare Nasenl\xF6cher sch\xFCtzen
+      es vor Sandst\xFCrmen, w\xE4hrend breite F\xFC\xDFe das Einsinken im Sand verhindern."
+  - animalName: Lion
+    question: "Wie nennt man eine Gruppe von L\xF6wen?"
+    answers:
+    - Herde
+    - Rudel
+    - Schwarm
+    correctAnswerIndex: 2
+    informationText: "L\xF6wen sind die einzigen Gro\xDFkatzen, die in Gruppen leben.
+      Ein Rudel besteht meist aus mehreren L\xF6winnen, ihren Jungen und wenigen
+      L\xF6wenm\xE4nnchen. Gemeinsam sind sie besser gesch\xFCtzt und erfolgreicher
+      bei der Jagd."
   - animalName: Penguin
     question: Welcher Lebensraum passt zum Pinguin?
     answers:
@@ -3722,6 +4002,46 @@ MonoBehaviour:
       angepasst. Ihr dichtes Federkleid und eine dicke Fettschicht sch\xFCtzen sie
       vor extremer K\xE4lte. Mit ihren stromlinienf\xF6rmigen K\xF6rpern k\xF6nnen
       sie schnell durch das Wasser schwimmen und Fische fangen."
+  - animalName: Penguin
+    question: "Warum k\xF6nnen Pinguine nicht fliegen?"
+    answers:
+    - "Weil ihre Fl\xFCgel zu klein sind."
+    - "Weil sich ihre Fl\xFCgel zu Flossen entwickelt haben."
+    - Weil sie Angst vor der Luft haben.
+    correctAnswerIndex: 1
+    informationText: "Pinguine benutzen ihre Fl\xFCgel wie Flossen. Damit k\xF6nnen
+      sie blitzschnell durchs Wasser schwimmen. So fangen sie Fische und entkommen
+      Feinden."
+  - animalName: Penguin
+    question: Was frisst ein Pinguin am liebsten?
+    answers:
+    - Fische
+    - "Bl\xE4tter"
+    - Beeren
+    correctAnswerIndex: 0
+    informationText: "Pinguine fressen vor allem Fische, Krill und kleine Tintenfische.
+      Sie tauchen geschickt unter Wasser, um ihre Nahrung zu finden. Manche Arten
+      k\xF6nnen dabei mehrere Minuten die Luft anhalten."
+  - animalName: Penguin
+    question: "Wie bleiben Pinguine in der K\xE4lte warm?"
+    answers:
+    - Sie bauen sich ein Feuer.
+    - Sie ziehen im Winter nach Afrika.
+    - Sie haben dichtes Gefieder und eine dicke Fettschicht.
+    correctAnswerIndex: 2
+    informationText: "Pinguine haben ein dichtes, wasserabweisendes Federkleid und
+      eine dicke Fettschicht. Beides sch\xFCtzt sie vor eisigen Temperaturen. Oft
+      kuscheln sie sich auch eng zusammen, um sich gegenseitig zu w\xE4rmen."
+  - animalName: Penguin
+    question: Wie bewegen sich Pinguine im Wasser?
+    answers:
+    - Sie treiben nur auf den Wellen.
+    - Sie schwimmen mit ihren Flossen.
+    - "Sie laufen \xFCber den Meeresboden."
+    correctAnswerIndex: 1
+    informationText: "Pinguine geh\xF6ren zu den besten Schwimmern unter den V\xF6geln.
+      Mit ihren kr\xE4ftigen Flossen \"fliegen\" sie f\xF6rmlich durchs Wasser. So
+      k\xF6nnen sie schnell ihre Beute fangen und weite Strecken zur\xFCcklegen."
   - animalName: Panda
     question: Welcher Lebensraum passt zum Panda?
     answers:
@@ -3729,6 +4049,47 @@ MonoBehaviour:
     - Gebirge
     - Wald
     correctAnswerIndex: 2
+    informationText: "Der Gro\xDFe Panda lebt in den Bambusw\xE4ldern Chinas und
+      ern\xE4hrt sich fast ausschlie\xDFlich von Bambus. Seine kr\xE4ftigen Kiefer
+      und starken Z\xE4hne helfen ihm, die harten Pflanzen zu zerkleinern. Dank seines
+      dichten Fells bleibt er auch in den k\xFChlen Bergregionen warm."
+  - animalName: Panda
+    question: Was frisst ein Panda am liebsten?
+    answers:
+    - Bambus
+    - Fleisch
+    - "\xC4pfel"
+    correctAnswerIndex: 0
+    informationText: Riesenpandas fressen fast nur Bambus. Jeden Tag verbringen sie
+      viele Stunden mit Fressen. Ein Panda kann dabei bis zu 20 Kilogramm Bambus
+      am Tag verspeisen.
+  - animalName: Panda
+    question: Warum haben Pandas einen "Extra-Daumen"?
+    answers:
+    - "Damit sie besser klettern k\xF6nnen."
+    - "Damit sie Bambus gut festhalten k\xF6nnen."
+    - "Damit sie schneller laufen k\xF6nnen."
+    correctAnswerIndex: 1
+    informationText: "Pandas haben keinen echten sechsten Finger. Ein besonderer
+      Knochen am Handgelenk funktioniert aber wie ein Daumen. Damit k\xF6nnen sie
+      Bambusst\xE4ngel besonders gut greifen."
+  - animalName: Panda
+    question: "Warum sind Pandas schwarz und wei\xDF?"
+    answers:
+    - Damit sie im Dunkeln leuchten.
+    - Damit andere Tiere sie besser sehen.
+    - Die Farben helfen ihnen bei Tarnung und Erkennung.
+    correctAnswerIndex: 2
+    informationText: "Das wei\xDFe Fell hilft Pandas, sich im Schnee zu tarnen. Die
+      schwarzen Flecken fallen im dunklen Wald weniger auf. Au\xDFerdem erkennen
+      sich Pandas an ihrem besonderen Fellmuster."
+  - animalName: Panda
+    question: Was machen Pandas besonders gerne?
+    answers:
+    - Sie fliegen von Baum zu Baum.
+    - Sie klettern und ruhen sich oft aus.
+    - "Sie graben tiefe H\xF6hlen."
+    correctAnswerIndex: 1
     informationText: "Der Gro\xDFe Panda lebt in den Bambusw\xE4ldern Chinas und
       ern\xE4hrt sich fast ausschlie\xDFlich von Bambus. Seine kr\xE4ftigen Kiefer
       und starken Z\xE4hne helfen ihm, die harten Pflanzen zu zerkleinern. Dank seines
@@ -3744,6 +4105,47 @@ MonoBehaviour:
       Mithilfe der Echoortung k\xF6nnen sie Beute finden und sich selbst in tr\xFCbem
       Wasser orientieren. Ihr intelligentes Sozialverhalten hilft ihnen, gemeinsam
       Nahrung zu suchen und Gefahren zu vermeiden."
+  - animalName: Dolphin
+    question: "Wie finden Delfine auch im tr\xFCben Wasser ihren Weg?"
+    answers:
+    - Mit ihrem Geruchssinn.
+    - Mit Klicklauten und Echos.
+    - Mit ihren Schnurrhaaren.
+    correctAnswerIndex: 1
+    informationText: "Delfine senden Klicklaute aus, die von Gegenst\xE4nden zur\xFCckgeworfen
+      werden. So k\xF6nnen sie erkennen, wo sich Fische oder Hindernisse befinden.
+      Diese besondere F\xE4higkeit nennt man Echoortung."
+  - animalName: Dolphin
+    question: Wie schlafen Delfine, ohne zu ertrinken?
+    answers:
+    - Sie schlafen tief auf dem Meeresboden.
+    - Sie schlafen gar nicht.
+    - "Immer nur eine Gehirnh\xE4lfte schl\xE4ft gleichzeitig."
+    correctAnswerIndex: 2
+    informationText: "Beim Schlafen bleibt eine Gehirnh\xE4lfte wach. So k\xF6nnen
+      Delfine weiter atmen und auf Gefahren achten. Nach einiger Zeit wechseln die
+      Gehirnh\xE4lften ihre Aufgabe."
+  - animalName: Dolphin
+    question: Warum springen Delfine manchmal aus dem Wasser?
+    answers:
+    - "Um die Sonne zu genie\xDFen."
+    - Zur Kommunikation, zum Spielen oder um schneller zu schwimmen.
+    - "Um V\xF6gel zu erschrecken."
+    correctAnswerIndex: 1
+    informationText: "Delfine springen aus vielen Gr\xFCnden aus dem Wasser. Sie
+      verst\xE4ndigen sich so mit anderen Delfinen, spielen miteinander oder sparen
+      beim schnellen Schwimmen Energie. Au\xDFerdem k\xF6nnen sie sich dabei von
+      kleinen Parasiten befreien."
+  - animalName: Dolphin
+    question: Wie atmen Delfine?
+    answers:
+    - Mit Kiemen wie Fische.
+    - "Mit einer Atem\xF6ffnung auf dem Kopf."
+    - Durch ihre Haut.
+    correctAnswerIndex: 0
+    informationText: "Delfine sind S\xE4ugetiere und m\xFCssen Luft atmen. Daf\xFCr
+      kommen sie regelm\xE4\xDFig an die Wasseroberfl\xE4che und atmen durch ihre
+      Atem\xF6ffnung auf dem Kopf. Danach tauchen sie wieder ins Meer ab."
   - animalName: Camel
     question: Welcher Lebensraum passt zum Kamel?
     answers:
@@ -3755,6 +4157,62 @@ MonoBehaviour:
       Seine H\xF6cker speichern Fettreserven, aus denen es bei Nahrungsmangel Energie
       gewinnen kann. Lange Wimpern und verschlie\xDFbare Nasenl\xF6cher sch\xFCtzen
       es vor Sandst\xFCrmen, w\xE4hrend breite F\xFC\xDFe das Einsinken im Sand verhindern."
+  - animalName: Camel
+    question: "Was speichern Kamele in ihren H\xF6ckern?"
+    answers:
+    - Wasser
+    - Fett
+    - Sand
+    correctAnswerIndex: 1
+    informationText: "Viele Menschen glauben, Kamele speichern Wasser in ihren H\xF6ckern.
+      Tats\xE4chlich speichern sie dort Fett als Energiereserve. So k\xF6nnen sie
+      lange Zeit mit wenig Nahrung auskommen."
+  - animalName: Camel
+    question: Warum haben Kamele lange Wimpern?
+    answers:
+    - "Damit sie sch\xF6ner aussehen."
+    - "Sie sch\xFCtzen die Augen vor Sand."
+    - "Damit sie besser sehen k\xF6nnen."
+    correctAnswerIndex: 1
+    informationText: "Das Kamel ist perfekt an das Leben in trockenen W\xFCsten angepasst.
+      Seine H\xF6cker speichern Fettreserven, aus denen es bei Nahrungsmangel Energie
+      gewinnen kann. Lange Wimpern und verschlie\xDFbare Nasenl\xF6cher sch\xFCtzen
+      es vor Sandst\xFCrmen, w\xE4hrend breite F\xFC\xDFe das Einsinken im Sand verhindern."
+  - animalName: Camel
+    question: Welcher Lebensraum passt zum Kamel?
+    answers:
+    - Grasland
+    - Sumpf
+    - "W\xFCste"
+    correctAnswerIndex: 2
+    informationText: "Das Kamel ist perfekt an das Leben in trockenen W\xFCsten angepasst.
+      Seine H\xF6cker speichern Fettreserven, aus denen es bei Nahrungsmangel Energie
+      gewinnen kann. Lange Wimpern und verschlie\xDFbare Nasenl\xF6cher sch\xFCtzen
+      es vor Sandst\xFCrmen, w\xE4hrend breite F\xFC\xDFe das Einsinken im Sand verhindern."
+  - animalName: Camel
+    question: Welcher Lebensraum passt zum Kamel?
+    answers:
+    - Grasland
+    - Sumpf
+    - "W\xFCste"
+    correctAnswerIndex: 2
+    informationText: "Das Kamel ist perfekt an das Leben in trockenen W\xFCsten angepasst.
+      Seine H\xF6cker speichern Fettreserven, aus denen es bei Nahrungsmangel Energie
+      gewinnen kann. Lange Wimpern und verschlie\xDFbare Nasenl\xF6cher sch\xFCtzen
+      es vor Sandst\xFCrmen, w\xE4hrend breite F\xFC\xDFe das Einsinken im Sand verhindern."
+  currentQuestion:
+    animalName: 
+    question: 
+    answers: []
+    correctAnswerIndex: 0
+    informationText: 
+  currentQuestions: []
+  currentQuestionIndex: 0
+  score: 0
+  nextQuestionButton: {fileID: 525972589}
+  continueButton: {fileID: 1661098290}
+  retryButton: {fileID: 0}
+  correctAnswers: 0
 --- !u!4 &1778893000
 Transform:
   m_ObjectHideFlags: 0
@@ -3770,6 +4228,292 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1778893001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778892998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c236c9b5b395f6145837c5bc97143da6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  menuCanvas: {fileID: 1705242776}
+  arPlacement: {fileID: 47452815}
+  quizPanel: {fileID: 299991087}
+  resultPanel: {fileID: 1712006534}
+  questionText: {fileID: 344996547}
+  answer1Text: {fileID: 1585198227}
+  answer2Text: {fileID: 2142882326}
+  answer3Text: {fileID: 946008013}
+  resultText: {fileID: 1238955039}
+  infoText: {fileID: 2084315830}
+  scoreText: {fileID: 1395732612}
+  questions:
+  - animalName: Lion
+    question: "Welcher Lebensraum passt zum L\xF6wen?"
+    answers:
+    - Savanne
+    - Arktis
+    - Ozean
+    correctAnswerIndex: 0
+    informationText: "Der L\xF6we lebt in den weiten Savannen Afrikas, wo sein sandfarbenes
+      Fell ihn perfekt tarnt. Als Rudeltier jagt er gemeinsam mit anderen L\xF6wen,
+      was die Jagd auf gro\xDFe Beutetiere erleichtert. Seine kr\xE4ftigen Muskeln
+      und scharfen Sinne machen ihn zu einem erfolgreichen J\xE4ger."
+  - animalName: Lion
+    question: "Warum br\xFCllt ein L\xF6we?"
+    answers:
+    - "Damit die V\xF6gel mitsingen."
+    - "Um andere L\xF6wen zu warnen und sein Revier zu zeigen."
+    - Um Regen herbeizurufen.
+    correctAnswerIndex: 1
+    informationText: "Ein L\xF6wenbr\xFCllen kann bis zu 8 Kilometer weit zu h\xF6ren
+      sein. Damit zeigen L\xF6wen anderen Tieren und L\xF6wen, dass das Gebiet bereits
+      besetzt ist. So vermeiden sie oft K\xE4mpfe."
+  - animalName: Lion
+    question: "Was frisst ein L\xF6we haupts\xE4chlich?"
+    answers:
+    - Fleisch
+    - Gras
+    - Obst
+    correctAnswerIndex: 0
+    informationText: "L\xF6wen sind Fleischfresser. Sie jagen gemeinsam Tiere wie
+      Zebras oder Antilopen. Mit ihren kr\xE4ftigen Z\xE4hnen k\xF6nnen sie ihre
+      Beute gut fressen."
+  - animalName: Lion
+    question: "Warum hat ein L\xF6wenm\xE4nnchen eine gro\xDFe M\xE4hne?"
+    answers:
+    - Damit es besser schwimmen kann.
+    - Damit es sich vor der Sonne verstecken kann.
+    - "Sie sch\xFCtzt den Hals und beeindruckt andere L\xF6wen."
+    correctAnswerIndex: 2
+    informationText: "Die M\xE4hne sch\xFCtzt den Hals eines L\xF6wen bei K\xE4mpfen.
+      Au\xDFerdem zeigt eine gro\xDFe, kr\xE4ftige M\xE4hne anderen L\xF6wen, dass
+      das M\xE4nnchen stark und gesund ist."
+  - animalName: Lion
+    question: "Wie nennt man eine Gruppe von L\xF6wen?"
+    answers:
+    - Herde
+    - Rudel
+    - Schwarm
+    correctAnswerIndex: 1
+    informationText: "L\xF6wen sind die einzigen Gro\xDFkatzen, die in Gruppen leben.
+      Ein Rudel besteht meist aus mehreren L\xF6winnen, ihren Jungen und wenigen
+      L\xF6wenm\xE4nnchen. Gemeinsam sind sie besser gesch\xFCtzt und erfolgreicher
+      bei der Jagd."
+  - animalName: Penguin
+    question: Welcher Lebensraum passt zum Pinguin?
+    answers:
+    - "W\xFCste"
+    - Antarktis
+    - Savanne
+    correctAnswerIndex: 1
+    informationText: "Pinguine sind hervorragend an das Leben in eisigen Polarregionen
+      angepasst. Ihr dichtes Federkleid und eine dicke Fettschicht sch\xFCtzen sie
+      vor extremer K\xE4lte. Mit ihren stromlinienf\xF6rmigen K\xF6rpern k\xF6nnen
+      sie schnell durch das Wasser schwimmen und Fische fangen."
+  - animalName: Penguin
+    question: "Warum k\xF6nnen Pinguine nicht fliegen?"
+    answers:
+    - "Weil ihre Fl\xFCgel zu klein sind."
+    - "Weil sich ihre Fl\xFCgel zu Flossen entwickelt haben."
+    - Weil sie Angst vor der Luft haben.
+    correctAnswerIndex: 1
+    informationText: "Pinguine benutzen ihre Fl\xFCgel wie Flossen. Damit k\xF6nnen
+      sie blitzschnell durchs Wasser schwimmen. So fangen sie Fische und entkommen
+      Feinden."
+  - animalName: Penguin
+    question: Was frisst ein Pinguin am liebsten?
+    answers:
+    - Fische
+    - "Bl\xE4tter"
+    - Beeren
+    correctAnswerIndex: 0
+    informationText: "Pinguine fressen vor allem Fische, Krill und kleine Tintenfische.
+      Sie tauchen geschickt unter Wasser, um ihre Nahrung zu finden. Manche Arten
+      k\xF6nnen dabei mehrere Minuten die Luft anhalten."
+  - animalName: Penguin
+    question: "Wie bleiben Pinguine in der K\xE4lte warm?"
+    answers:
+    - Sie bauen sich ein Feuer.
+    - Sie ziehen im Winter nach Afrika.
+    - Sie haben dichtes Gefieder und eine dicke Fettschicht.
+    correctAnswerIndex: 2
+    informationText: "Pinguine haben ein dichtes, wasserabweisendes Federkleid und
+      eine dicke Fettschicht. Beides sch\xFCtzt sie vor eisigen Temperaturen. Oft
+      kuscheln sie sich auch eng zusammen, um sich gegenseitig zu w\xE4rmen."
+  - animalName: Penguin
+    question: Wie bewegen sich Pinguine im Wasser?
+    answers:
+    - Sie treiben nur auf den Wellen.
+    - Sie schwimmen mit ihren Flossen.
+    - "Sie laufen \xFCber den Meeresboden."
+    correctAnswerIndex: 1
+    informationText: "Pinguine geh\xF6ren zu den besten Schwimmern unter den V\xF6geln.
+      Mit ihren kr\xE4ftigen Flossen \"fliegen\" sie f\xF6rmlich durchs Wasser. So
+      k\xF6nnen sie schnell ihre Beute fangen und weite Strecken zur\xFCcklegen."
+  - animalName: Panda
+    question: Welcher Lebensraum passt zum Panda?
+    answers:
+    - "W\xFCste"
+    - Gebirge
+    - Wald
+    correctAnswerIndex: 2
+    informationText: "Der Gro\xDFe Panda lebt in den Bambusw\xE4ldern Chinas und
+      ern\xE4hrt sich fast ausschlie\xDFlich von Bambus. Seine kr\xE4ftigen Kiefer
+      und starken Z\xE4hne helfen ihm, die harten Pflanzen zu zerkleinern. Dank seines
+      dichten Fells bleibt er auch in den k\xFChlen Bergregionen warm."
+  - animalName: Panda
+    question: Was frisst ein Panda am liebsten?
+    answers:
+    - Bambus
+    - Fleisch
+    - "\xC4pfel"
+    correctAnswerIndex: 0
+    informationText: Riesenpandas fressen fast nur Bambus. Jeden Tag verbringen sie
+      viele Stunden mit Fressen. Ein Panda kann dabei bis zu 20 Kilogramm Bambus
+      am Tag verspeisen.
+  - animalName: Panda
+    question: Warum haben Pandas einen "Extra-Daumen"?
+    answers:
+    - "Damit sie besser klettern k\xF6nnen."
+    - "Damit sie Bambus gut festhalten k\xF6nnen."
+    - "Damit sie schneller laufen k\xF6nnen."
+    correctAnswerIndex: 1
+    informationText: "Pandas haben keinen echten sechsten Finger. Ein besonderer
+      Knochen am Handgelenk funktioniert aber wie ein Daumen. Damit k\xF6nnen sie
+      Bambusst\xE4ngel besonders gut greifen."
+  - animalName: Panda
+    question: "Warum sind Pandas schwarz und wei\xDF?"
+    answers:
+    - Damit sie im Dunkeln leuchten.
+    - Damit andere Tiere sie besser sehen.
+    - Die Farben helfen ihnen bei Tarnung und Erkennung.
+    correctAnswerIndex: 2
+    informationText: "Das wei\xDFe Fell hilft Pandas, sich im Schnee zu tarnen. Die
+      schwarzen Flecken fallen im dunklen Wald weniger auf. Au\xDFerdem erkennen
+      sich Pandas an ihrem besonderen Fellmuster."
+  - animalName: Panda
+    question: Was machen Pandas besonders gerne?
+    answers:
+    - Sie fliegen von Baum zu Baum.
+    - Sie klettern und ruhen sich oft aus.
+    - "Sie graben tiefe H\xF6hlen."
+    correctAnswerIndex: 1
+    informationText: "Der Gro\xDFe Panda lebt in den Bambusw\xE4ldern Chinas und
+      ern\xE4hrt sich fast ausschlie\xDFlich von Bambus. Seine kr\xE4ftigen Kiefer
+      und starken Z\xE4hne helfen ihm, die harten Pflanzen zu zerkleinern. Dank seines
+      dichten Fells bleibt er auch in den k\xFChlen Bergregionen warm."
+  - animalName: Dolphin
+    question: Welcher Lebensraum passt zum Delfin?
+    answers:
+    - Ozean
+    - Regenwald
+    - Fluss
+    correctAnswerIndex: 0
+    informationText: "Delfine leben in den Ozeanen und sind ausgezeichnete Schwimmer.
+      Mithilfe der Echoortung k\xF6nnen sie Beute finden und sich selbst in tr\xFCbem
+      Wasser orientieren. Ihr intelligentes Sozialverhalten hilft ihnen, gemeinsam
+      Nahrung zu suchen und Gefahren zu vermeiden."
+  - animalName: Dolphin
+    question: "Wie finden Delfine auch im tr\xFCben Wasser ihren Weg?"
+    answers:
+    - Mit ihrem Geruchssinn.
+    - Mit Klicklauten und Echos.
+    - Mit ihren Schnurrhaaren.
+    correctAnswerIndex: 1
+    informationText: "Delfine senden Klicklaute aus, die von Gegenst\xE4nden zur\xFCckgeworfen
+      werden. So k\xF6nnen sie erkennen, wo sich Fische oder Hindernisse befinden.
+      Diese besondere F\xE4higkeit nennt man Echoortung."
+  - animalName: Dolphin
+    question: Wie schlafen Delfine, ohne zu ertrinken?
+    answers:
+    - Sie schlafen tief auf dem Meeresboden.
+    - Sie schlafen gar nicht.
+    - "Immer nur eine Gehirnh\xE4lfte schl\xE4ft gleichzeitig."
+    correctAnswerIndex: 2
+    informationText: "Beim Schlafen bleibt eine Gehirnh\xE4lfte wach. So k\xF6nnen
+      Delfine weiter atmen und auf Gefahren achten. Nach einiger Zeit wechseln die
+      Gehirnh\xE4lften ihre Aufgabe."
+  - animalName: Dolphin
+    question: Warum springen Delfine manchmal aus dem Wasser?
+    answers:
+    - "Um die Sonne zu genie\xDFen."
+    - Zur Kommunikation, zum Spielen oder um schneller zu schwimmen.
+    - "Um V\xF6gel zu erschrecken."
+    correctAnswerIndex: 1
+    informationText: "Delfine springen aus vielen Gr\xFCnden aus dem Wasser. Sie
+      verst\xE4ndigen sich so mit anderen Delfinen, spielen miteinander oder sparen
+      beim schnellen Schwimmen Energie. Au\xDFerdem k\xF6nnen sie sich dabei von
+      kleinen Parasiten befreien."
+  - animalName: Dolphin
+    question: Wie atmen Delfine?
+    answers:
+    - Mit Kiemen wie Fische.
+    - "Mit einer Atem\xF6ffnung auf dem Kopf."
+    - Durch ihre Haut.
+    correctAnswerIndex: 1
+    informationText: "Delfine sind S\xE4ugetiere und m\xFCssen Luft atmen. Daf\xFCr
+      kommen sie regelm\xE4\xDFig an die Wasseroberfl\xE4che und atmen durch ihre
+      Atem\xF6ffnung auf dem Kopf. Danach tauchen sie wieder ins Meer ab."
+  - animalName: Camel
+    question: Welcher Lebensraum passt zum Kamel?
+    answers:
+    - Grasland
+    - Sumpf
+    - "W\xFCste"
+    correctAnswerIndex: 2
+    informationText: "Das Kamel ist perfekt an das Leben in trockenen W\xFCsten angepasst.
+      Seine H\xF6cker speichern Fettreserven, aus denen es bei Nahrungsmangel Energie
+      gewinnen kann. Lange Wimpern und verschlie\xDFbare Nasenl\xF6cher sch\xFCtzen
+      es vor Sandst\xFCrmen, w\xE4hrend breite F\xFC\xDFe das Einsinken im Sand verhindern."
+  - animalName: Camel
+    question: "Was speichern Kamele in ihren H\xF6ckern?"
+    answers:
+    - Wasser
+    - Fett
+    - Sand
+    correctAnswerIndex: 1
+    informationText: "Viele Menschen glauben, Kamele speichern Wasser in ihren H\xF6ckern.
+      Tats\xE4chlich speichern sie dort Fett als Energiereserve. So k\xF6nnen sie
+      lange Zeit mit wenig Nahrung auskommen."
+  - animalName: Camel
+    question: Warum haben Kamele lange Wimpern?
+    answers:
+    - "Damit sie sch\xF6ner aussehen."
+    - "Sie sch\xFCtzen die Augen vor Sand."
+    - "Damit sie besser sehen k\xF6nnen."
+    correctAnswerIndex: 1
+    informationText: "Das Kamel ist perfekt an das Leben in trockenen W\xFCsten angepasst.
+      Seine H\xF6cker speichern Fettreserven, aus denen es bei Nahrungsmangel Energie
+      gewinnen kann. Lange Wimpern und verschlie\xDFbare Nasenl\xF6cher sch\xFCtzen
+      es vor Sandst\xFCrmen, w\xE4hrend breite F\xFC\xDFe das Einsinken im Sand verhindern."
+  - animalName: Camel
+    question: "Warum haben Kamele breite F\xFC\xDFe?"
+    answers:
+    - Damit sie im Sand nicht so leicht einsinken.
+    - "Damit sie schneller schwimmen k\xF6nnen."
+    - "Damit sie besser klettern k\xF6nnen."
+    correctAnswerIndex: 0
+    informationText: "Die breiten, weichen F\xFC\xDFe verteilen das Gewicht des Kamels.
+      Dadurch sinkt es im lockeren W\xFCstensand kaum ein. So kann es lange Strecken
+      leichter zur\xFCcklegen."
+  - animalName: Camel
+    question: Wie lange kann ein Kamel ohne Wasser auskommen?
+    answers:
+    - Nur einen Tag.
+    - Zwei bis drei Tage.
+    - Mehrere Tage bis Wochen, je nach Wetter und Nahrung.
+    correctAnswerIndex: 2
+    informationText: "Kamele sind perfekt an das Leben in der W\xFCste angepasst.
+      Sie verlieren nur wenig Wasser und k\xF6nnen lange ohne Trinken auskommen.
+      Finden sie eine Wasserstelle, trinken sie in kurzer Zeit sehr gro\xDFe Mengen
+      Wasser."
+  nextQuestionButton: {fileID: 525972589}
+  continueButton: {fileID: 1661098290}
 --- !u!1 &1867870034
 GameObject:
   m_ObjectHideFlags: 0
@@ -3948,8 +4692,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.8699951, y: -124.99997}
-  m_SizeDelta: {x: 218.2143, y: 53.7683}
+  m_AnchoredPosition: {x: 0, y: -185}
+  m_SizeDelta: {x: 700, y: 53.7683}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1901050362
 MonoBehaviour:
@@ -3995,7 +4739,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1778892999}
+      - m_Target: {fileID: 1778893001}
         m_TargetAssemblyTypeName: QuizManager, Assembly-CSharp
         m_MethodName: SelectAnswer
         m_Mode: 3
@@ -4207,7 +4951,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &2074833060
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4689,10 +5433,10 @@ SceneRoots:
   m_Roots:
   - {fileID: 1867870037}
   - {fileID: 47452811}
+  - {fileID: 119681296}
   - {fileID: 410087041}
   - {fileID: 832575519}
   - {fileID: 1684888562}
-  - {fileID: 119681296}
   - {fileID: 1778893000}
   - {fileID: 2074833063}
   - {fileID: 111535490}

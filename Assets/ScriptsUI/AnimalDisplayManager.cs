@@ -1,7 +1,8 @@
 using UnityEngine;
 
 public class AnimalDisplayManager : MonoBehaviour
-{
+{ 
+
     [Header("Tiermodelle")]
     public GameObject lion;
     public GameObject penguin;
@@ -64,4 +65,11 @@ public class AnimalDisplayManager : MonoBehaviour
         dolphin.SetActive(false);
         camel.SetActive(false);
     }
+    public void ResetAnimals()
+    {
+        HideAllAnimals();
+        currentAnimal = "";
+    }
+
+
 }

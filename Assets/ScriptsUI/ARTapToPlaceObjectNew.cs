@@ -11,6 +11,9 @@ public class ARTapToPlaceObjectNew : MonoBehaviour
     [SerializeField]
     private GameObject gameObjectToInstantiate;
 
+    [SerializeField]
+    private AnimalDisplayManager animalDisplayManager;
+
     private GameObject spawnedObject;
 
     private ARRaycastManager arRaycastManager;
@@ -21,7 +24,7 @@ public class ARTapToPlaceObjectNew : MonoBehaviour
     private bool isDragging = false;
 
     // Nach dem Platzieren wird die Position gesperrt
-    private bool placementLocked = false;
+    public bool placementLocked = false;
 
     private void Awake()
     {
@@ -145,4 +148,19 @@ public class ARTapToPlaceObjectNew : MonoBehaviour
 
         return results.Count > 0;
     }
+
+    public void ResetPlacement()
+    {
+        placementLocked = false;
+        isDragging = false;
+
+        if (spawnedObject != null)
+        {
+            Destroy(spawnedObject);
+            spawnedObject = null;
+        }
+
+        animalDisplayManager.ResetAnimals();
+    }
+
 }
